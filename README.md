@@ -66,7 +66,7 @@ Make sure you have Google Colab or a local Python environment configured with a 
 ### Running the Project
 1. Clone this repository:
 ```bash
-   git clone [https://github.com/jeongwonbahk/deep-learning-song-recommender.git](https://github.com/jeongwonbahk/deep-learning-song-recommender.git)
+   git clone https://github.com/jeongwonericpark/deep-learning-song-recommender.git
    ```
 2. Ensure `songs.csv` and your Intel Dataset paths are correctly mapped within the environment script.
-3. Execute the cells inside `코드.ipynb` to train/load the weights and test your custom images.
+3. Execute the cells inside `main.ipynb` to train/load the weights and test your custom images.
